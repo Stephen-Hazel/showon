@@ -5,6 +5,7 @@ import android.app.Activity
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.graphics.Typeface
+import android.media.projection.MediaProjectionConfig
 import android.media.projection.MediaProjectionManager
 import android.net.nsd.NsdManager
 import android.net.nsd.NsdServiceInfo
@@ -258,7 +259,13 @@ class MainActivity : Activity() {
         pendingPort = port
         pendingName = name
         val mpm = getSystemService(MediaProjectionManager::class.java)
-        startActivityForResult(mpm.createScreenCaptureIntent(), REQUEST_CAPTURE)
+        // Always capture the whole screen: on Android 14+ this skips the "single app" option.
+        val captureIntent = if (Build.VERSION.SDK_INT >= 34) {
+            mpm.createScreenCaptureIntent(MediaProjectionConfig.createConfigForDefaultDisplay())
+        } else {
+            mpm.createScreenCaptureIntent()
+        }
+        startActivityForResult(captureIntent, REQUEST_CAPTURE)
     }
 
     @Deprecated("Deprecated in Java")
