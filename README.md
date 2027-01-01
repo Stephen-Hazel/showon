@@ -12,6 +12,9 @@ Both devices must be on the same Wi-Fi network. Video only, no sound.
 
 Download `showon.apk` from the [latest release](../../releases/tag/latest)
 on **both** devices and open it.
+
+https://github.com/Stephen-Hazel/showon/releases/tag/latest
+
 Android will ask you to allow installs from your browser or file manager the first time.
 
 ## How it works
