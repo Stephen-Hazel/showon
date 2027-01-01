@@ -39,6 +39,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release delete latest --yes --cleanup-tag || true
+          notes="Built from ${GITHUB_SHA::7}. Download showon.apk"
+          notes+=" on both the phone and the tablet."
           gh release create latest showon.apk \
             --title "showon (latest build)" \
-            --notes "Built from ${GITHUB_SHA::7}. Download showon.apk on both the phone and the tablet."
+            --notes "$notes"

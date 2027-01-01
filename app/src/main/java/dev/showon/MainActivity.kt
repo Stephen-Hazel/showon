@@ -217,7 +217,9 @@ class MainActivity : Activity() {
     private fun render() {
         receiversBox.removeAllViews()
         searchingText.text = if (found.isEmpty()) {
-            "Looking for devices on your Wi-Fi…\n(Open showon on the tablet and tap “Show a phone's screen”.)"
+            "Looking for devices on your Wi-Fi…\n" +
+            "(Open showon on the tablet " +
+            "and tap “Show a phone's screen”.)"
         } else {
             "Tap a device to share your screen with it:"
         }

@@ -199,7 +199,8 @@ class ReceiverActivity : Activity(), SurfaceHolder.Callback {
             else -> "$ip:$port"
         }
         status.text = "Ready to show a screen\n\n" +
-                "On your phone, open showon and tap\n“${Net.deviceName(this)}”\n\n" +
+                "On your phone, open showon and tap\n" +
+                "“${Net.deviceName(this)}”\n\n" +
                 "or type this address:\n$address"
         status.visibility = View.VISIBLE
     }
