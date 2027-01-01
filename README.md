@@ -1,15 +1,15 @@
-# viewz
+# showon
 
 Show your phone's screen on a tablet over Wi-Fi. One app, two modes:
 
-- **Tablet:** open viewz and tap **Show a phone's screen on this device**.
-- **Phone:** open viewz, tap the tablet's name (or type the address shown on the tablet), then allow the screen-capture prompt.
+- **Tablet:** open showon and tap **Show a phone's screen on this device**.
+- **Phone:** open showon, tap the tablet's name (or type the address shown on the tablet), then allow the screen-capture prompt.
 
 Both devices must be on the same Wi-Fi network. Video only, no sound.
 
 ## Install
 
-Download `viewz.apk` from the [latest release](../../releases/tag/latest) on **both** devices and open it.
+Download `showon.apk` from the [latest release](../../releases/tag/latest) on **both** devices and open it.
 Android will ask you to allow installs from your browser or file manager the first time.
 
 ## How it works

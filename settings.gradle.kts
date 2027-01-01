@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "viewz"
+rootProject.name = "showon"
 include(":app")

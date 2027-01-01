@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "dev.viewz"
+    namespace = "dev.showon"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "dev.viewz"
+        applicationId = "dev.showon"
         minSdk = 29
         targetSdk = 34
         versionCode = 1

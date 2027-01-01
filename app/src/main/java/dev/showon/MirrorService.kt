@@ -1,4 +1,4 @@
-package dev.viewz
+package dev.showon
 
 import android.app.Activity
 import android.app.Notification
@@ -38,8 +38,8 @@ import kotlin.math.min
 class MirrorService : Service() {
 
     companion object {
-        const val ACTION_START = "dev.viewz.START"
-        const val ACTION_STOP = "dev.viewz.STOP"
+        const val ACTION_START = "dev.showon.START"
+        const val ACTION_STOP = "dev.showon.STOP"
         const val EXTRA_RESULT_CODE = "resultCode"
         const val EXTRA_DATA = "data"
         const val EXTRA_HOST = "host"
@@ -187,7 +187,7 @@ class MirrorService : Service() {
             inputSurface = surface
 
             val vd = projection.createVirtualDisplay(
-                "viewz", size.width, size.height, size.dpi,
+                "showon", size.width, size.height, size.dpi,
                 DisplayManager.VIRTUAL_DISPLAY_FLAG_AUTO_MIRROR, surface, null, handler
             ) ?: throw IllegalStateException("Could not create capture display")
             virtualDisplay = vd
